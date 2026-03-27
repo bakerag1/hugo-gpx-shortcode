@@ -1,3 +1,7 @@
+> **This repository has moved.**
+>
+> Development continues at [orangeru-work/hugo-gpx-shortcode](https://github.com/orangeru-work/hugo-gpx-shortcode). This repository is no longer maintained.
+
 # GPX shortcode for Hugo
 
 This shortcode displays GPX tracks on a map using the [Leaflet library](https://leafletjs.com).
